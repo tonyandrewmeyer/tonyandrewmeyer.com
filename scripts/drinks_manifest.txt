@@ -65,3 +65,4 @@ boring-break-chocolate	https://boringmilk.com/products/boring%C2%AE-break-chocol
 clean-collective-energy-peach-nectarine	https://cleancollective.co.nz/products/energy-peach-nectarine
 skull-choc	https://skullmilk.nz/
 boring-break-vanilla	https://boringmilk.com/products/boring%C2%AE-break-vanilla-6-x-1l-bottles
+raglan-goodness-smoothie-super-berries	https://raglanfoodco.com/product-range/goodness-smoothie/
