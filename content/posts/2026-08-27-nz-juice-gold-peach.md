@@ -1,5 +1,5 @@
 ---
-title: "NZ Juice - Gold Peach"
+title: "NZ Juice Gold Peach"
 date: 2026-08-27T19:38:41+12:00
 draft: false
 slug: "nz-juice-gold-peach"

@@ -1,5 +1,5 @@
 ---
-title: "NZ Juice - Orange"
+title: "NZ Juice Orange"
 date: 2026-07-27T19:42:00+12:00
 draft: false
 slug: "nz-juice-orange"

@@ -1,5 +1,5 @@
 ---
-title: "Benjer - Nectarine"
+title: "Benjer Nectarine"
 date: 2026-07-13T23:40:00+12:00
 draft: false
 slug: "benjer-nectarine"

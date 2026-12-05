@@ -1,5 +1,5 @@
 ---
-title: "Foxton Fizz - Pineapple"
+title: "Foxton Fizz Pineapple"
 date: 2026-03-21T21:59:13+12:00
 slug: "foxton-fizz-pineapple"
 tags:

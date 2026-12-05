@@ -1,5 +1,5 @@
 ---
-title: "Karma Drinks - Karma Cola"
+title: "Karma Drinks Karma Cola"
 date: 2026-08-22T22:05:12+12:00
 draft: false
 slug: "karma-drinks-karma-cola"

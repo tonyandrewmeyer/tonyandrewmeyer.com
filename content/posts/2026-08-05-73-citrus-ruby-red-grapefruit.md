@@ -1,5 +1,5 @@
 ---
-title: "'73 Citrus - Ruby Red Grapefruit"
+title: "'73 Citrus Ruby Red Grapefruit"
 date: 2026-08-05T18:17:35+12:00
 draft: false
 slug: "73-citrus-ruby-red-grapefruit"

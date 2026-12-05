@@ -1,5 +1,5 @@
 ---
-title: "Karma Drinks - Apple, Orange, and Mango Juice"
+title: "Karma Drinks Apple, Orange, and Mango Juice"
 date: 2026-07-04T23:34:27+12:00
 draft: false
 slug: "karma-drinks-apple-orange-mango"

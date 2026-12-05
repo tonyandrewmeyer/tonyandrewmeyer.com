@@ -1,5 +1,5 @@
 ---
-title: "NZ Juice - Feijoa"
+title: "NZ Juice Feijoa"
 date: 2026-08-31T16:53:25+12:00
 draft: false
 slug: "nz-juice-feijoa"

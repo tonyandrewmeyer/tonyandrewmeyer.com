@@ -1,5 +1,5 @@
 ---
-title: "Foxton Fizz - Creaming Soda"
+title: "Foxton Fizz Creaming Soda"
 date: 2026-08-05T19:05:00+12:00
 draft: false
 slug: "foxton-fizz-creaming-soda"

@@ -1,5 +1,5 @@
 ---
-title: "Karma Drinks - Apple Juice"
+title: "Karma Drinks Apple Juice"
 date: 2026-03-27T13:35:54+12:00
 slug: "karma-drinks-apple-juice"
 tags:

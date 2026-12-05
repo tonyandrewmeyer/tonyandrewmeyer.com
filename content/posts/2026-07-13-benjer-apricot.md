@@ -1,5 +1,5 @@
 ---
-title: "Benjer - Apricot"
+title: "Benjer Apricot"
 date: 2026-07-13T23:20:00+12:00
 draft: false
 slug: "benjer-apricot"

@@ -1,5 +1,5 @@
 ---
-title: "Good Morning Juice - Apple & Blueberry"
+title: "Good Morning Juice Apple & Blueberry"
 date: 2026-07-27T19:29:00+12:00
 draft: false
 slug: "good-morning-juice-apple-blueberry"

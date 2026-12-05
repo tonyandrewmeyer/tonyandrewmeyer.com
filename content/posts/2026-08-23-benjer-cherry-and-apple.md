@@ -1,5 +1,5 @@
 ---
-title: "Benjer - Cherry & Apple"
+title: "Benjer Cherry & Apple"
 date: 2026-08-23T00:20:00+12:00
 draft: false
 slug: "benjer-cherry-and-apple"

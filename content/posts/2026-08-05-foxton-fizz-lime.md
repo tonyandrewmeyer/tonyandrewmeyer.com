@@ -1,5 +1,5 @@
 ---
-title: "Foxton Fizz - Lime"
+title: "Foxton Fizz Lime"
 date: 2026-08-05T17:53:02+12:00
 draft: false
 slug: "foxton-fizz-lime"

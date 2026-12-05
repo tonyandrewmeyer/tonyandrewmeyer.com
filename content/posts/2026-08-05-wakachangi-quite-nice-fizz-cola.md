@@ -1,5 +1,5 @@
 ---
-title: "Wakachangi Quite Nice Fizz - Cola"
+title: "Wakachangi Quite Nice Fizz Cola"
 date: 2026-08-05T18:01:04+12:00
 draft: false
 slug: "wakachangi-quite-nice-fizz-cola"

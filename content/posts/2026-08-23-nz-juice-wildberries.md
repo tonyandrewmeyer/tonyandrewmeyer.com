@@ -1,5 +1,5 @@
 ---
-title: "NZ Juice - Wildberries"
+title: "NZ Juice Wildberries"
 date: 2026-08-23T18:05:13+12:00
 draft: false
 slug: "nz-juice-wildberries"
