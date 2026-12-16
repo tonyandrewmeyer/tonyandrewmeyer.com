@@ -66,3 +66,4 @@ skull-choc	https://skullmilk.nz/
 boring-break-vanilla	https://boringmilk.com/products/boring%C2%AE-break-vanilla-6-x-1l-bottles
 raglan-goodness-smoothie-super-berries	https://raglanfoodco.com/product-range/goodness-smoothie/
 karma-drinks-apple-guava	https://karmadrinks.co.nz/products/karma-apple-guava-juice
+sippi-tropical	https://drinksippi.co.nz/products/sippi-tropical
