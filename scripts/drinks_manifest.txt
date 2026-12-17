@@ -68,3 +68,4 @@ raglan-goodness-smoothie-super-berries	https://raglanfoodco.com/product-range/go
 karma-drinks-apple-guava	https://karmadrinks.co.nz/products/karma-apple-guava-juice
 sippi-tropical	https://drinksippi.co.nz/products/sippi-tropical
 sippi-pineapple	https://drinksippi.co.nz/products/sippi-pineapple
+sippi-mango-orange	https://drinksippi.co.nz/products/sippi-mango-orange
