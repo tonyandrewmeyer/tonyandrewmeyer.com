@@ -70,3 +70,4 @@ sippi-tropical	https://drinksippi.co.nz/products/sippi-tropical
 sippi-pineapple	https://drinksippi.co.nz/products/sippi-pineapple
 sippi-mango-orange	https://drinksippi.co.nz/products/sippi-mango-orange
 sippi-apple-orange	https://drinksippi.co.nz/products/sippi-apple-orange
+petes-natural-pink-lemonade	https://petesnatural.co.nz/shop/petes-natural-pink-lemonade-12-pack-cans/
