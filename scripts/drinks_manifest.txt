@@ -72,3 +72,4 @@ sippi-mango-orange	https://drinksippi.co.nz/products/sippi-mango-orange
 sippi-apple-orange	https://drinksippi.co.nz/products/sippi-apple-orange
 petes-natural-pink-lemonade	https://petesnatural.co.nz/shop/petes-natural-pink-lemonade-12-pack-cans/
 petes-natural-kola	https://petesnatural.co.nz/shop/kola-12-pack-cans/
+node-rapid-hydration-mango	https://nodedrink.com/products/node-mango-electrolyte-drink-nz
