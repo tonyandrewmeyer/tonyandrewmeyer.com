@@ -2,7 +2,7 @@
 title: "Reply: Don't use dataclasses in your library's public API"
 date: 2026-12-04T22:39:29+13:00
 slug: "reply-dont-use-dataclasses-in-your-librarys-public-api"
-draft: true
+draft: false
 categories:
   - "Python"
   - "Work"
