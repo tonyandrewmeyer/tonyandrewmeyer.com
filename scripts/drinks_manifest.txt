@@ -74,3 +74,4 @@ petes-natural-pink-lemonade	https://petesnatural.co.nz/shop/petes-natural-pink-l
 petes-natural-kola	https://petesnatural.co.nz/shop/kola-12-pack-cans/
 node-rapid-hydration-mango	https://nodedrink.com/products/node-mango-electrolyte-drink-nz
 te-ledoz-tropical	https://www.teledoz.co.nz/shop/p/tropical
+skull-vanilla	https://skullmilk.nz/
