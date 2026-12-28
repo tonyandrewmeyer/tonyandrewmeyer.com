@@ -148,7 +148,7 @@ def read_export(path: Path) -> list[dict]:
                     "title": title,
                     "series": series,
                     "author": " ".join(row["Author"].split()),
-                    "rating": int(row["My Rating"] or 0),
+                    "rating": float(row["My Rating"] or 0),
                     "isbn": re.sub(r"\D", "", row.get("ISBN13") or ""),
                     "year": int(year),
                 }
@@ -156,10 +156,10 @@ def read_export(path: Path) -> list[dict]:
     return books
 
 
-def choose(books: list[dict], min_rating: int) -> tuple[dict, dict]:
+def choose(books: list[dict], min_rating: float) -> tuple[dict, dict]:
     """Pick the liked authors, and the series that haven't been given up on.
 
-    A series counts as given up on if the furthest book read was rated 1 or 2.
+    A series counts as given up on if the furthest book read was rated below 3.
     Both results map a name to the books it was chosen for, best evidence first.
     """
     authors: dict[str, list[dict]] = {}
@@ -174,7 +174,8 @@ def choose(books: list[dict], min_rating: int) -> tuple[dict, dict]:
     current = {}
     for name, entries in series.items():
         entries.sort(key=lambda e: -e[0])
-        if entries[0][1]["rating"] not in (1, 2):
+        rating = entries[0][1]["rating"]
+        if rating == 0 or rating >= 3:  # 0 means not rated.
             current[name] = [book for _, book in entries]
     return authors, current
 
@@ -196,7 +197,7 @@ def look_up(book: dict) -> dict:
     return found
 
 
-def build_watchlist(books: list[dict], min_rating: int, old: dict) -> dict:
+def build_watchlist(books: list[dict], min_rating: float, old: dict) -> dict:
     """Resolve the chosen authors and series, reusing ids already looked up."""
     liked, current = choose(books, min_rating)
     cache: dict[tuple[str, str], dict] = {}
@@ -460,7 +461,7 @@ def write_json(path: Path, data: dict) -> None:
     path.write_text(text + "\n", encoding="utf-8")
 
 
-def run_import(path: Path, min_rating: int) -> None:
+def run_import(path: Path, min_rating: float) -> None:
     """Build the watchlist from an export."""
     old = json.loads(WATCHLIST.read_text(encoding="utf-8")) if WATCHLIST.exists() else {}
     watchlist = build_watchlist(read_export(path), min_rating, old)
@@ -503,7 +504,7 @@ def main() -> None:
     commands = parser.add_subparsers(dest="command", required=True)
     importer = commands.add_parser("import", help="build the watchlist from a Goodreads export")
     importer.add_argument("csv", type=Path)
-    importer.add_argument("--min-rating", type=int, default=4, help="what counts as liked (4)")
+    importer.add_argument("--min-rating", type=float, default=4, help="what counts as liked (4)")
     checker = commands.add_parser("check", help="look for new books")
     checker.add_argument("--dry-run", action="store_true", help="print, but record nothing")
     args = parser.parse_args()

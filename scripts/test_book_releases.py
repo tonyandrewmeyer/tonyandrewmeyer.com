@@ -1,7 +1,9 @@
 """Tests for book_releases.py: python3 -m unittest discover scripts."""
 
 import datetime as dt
+import tempfile
 import unittest
+from pathlib import Path
 from unittest import mock
 
 import book_releases as br
@@ -79,6 +81,22 @@ class ChooseTests(unittest.TestCase):
         authors, series = br.choose(books, 4)
         self.assertEqual(set(authors), {"Ann Author", "Cat Dull"})
         self.assertEqual(set(series), {"Good", "Okay"})
+
+    def test_fractional_ratings(self):
+        """Half and quarter ratings are read, and compared with the cutoffs."""
+        rows = [
+            "Title,Author,My Rating,Exclusive Shelf",
+            '"A (Up, #1)",Four Quarter,4.25,read',
+            '"B (Down, #1)",Two Half,2.5,read',
+            '"C (Flat, #1)",Three Threequarter,3.75,read',
+            '"D (Blank, #1)",Not Rated,0,read',
+        ]
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "export.csv"
+            path.write_text("\n".join(rows), encoding="utf-8")
+            authors, series = br.choose(br.read_export(path), 4)
+        self.assertEqual(set(authors), {"Four Quarter"})
+        self.assertEqual(set(series), {"Up", "Flat", "Blank"})
 
 
 class FindNewTests(unittest.TestCase):
