@@ -1,0 +1,39 @@
+name: Check for new books
+
+on:
+  workflow_dispatch:
+  # Shortly before the daily site build, which publishes the updated feed.
+  schedule:
+    - cron: "17 15 * * *"
+
+permissions: {}
+
+concurrency:
+  group: book-releases
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # To commit the feed and the record of what's been seen.
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check Open Library
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python3 scripts/book_releases.py check
+      - name: Commit any changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add --all data/book_releases static
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update book releases"
+          gh auth setup-git
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

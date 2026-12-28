@@ -5,3 +5,4 @@ hugo.deb
 .DS_Store
 __pycache__/
 *.py[cod]
+goodreads_library_export*.csv

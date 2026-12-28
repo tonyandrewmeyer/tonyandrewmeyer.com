@@ -87,6 +87,28 @@ That scrapes the page's `og:image`, drops it in
 field. Re-runnable: existing files are skipped, but the `photo:` field is
 always rewritten so it stays in sync if a downloaded extension changes.
 
+## New book notifications
+
+`.github/workflows/book-releases.yml` runs `scripts/book_releases.py check`
+every day. It asks Open Library what has come out from authors I've rated 4 or
+5 on Goodreads, and in series I've started (unless I rated the furthest book
+I've read 1 or 2). New books go in an Atom feed at `/book-releases.xml`, and
+to my phone if the `NTFY_TOPIC` repository secret is set to an
+[ntfy.sh](https://ntfy.sh) topic. Anyone who knows the topic can read it, so
+use a long random name.
+
+Goodreads has no API or shelf feed any more, so the watchlist comes from an
+export, which needs redoing now and then to pick up new favourites:
+
+1. Goodreads -> My Books -> Import and export -> Export Library.
+2. `python3 scripts/book_releases.py import goodreads_library_export.csv`
+   (`--min-rating 5` to be pickier). The first import does a lookup a second
+   or so per author; later ones only look up what's new.
+3. Commit `data/book_releases/watchlist.json`, but not the export, which
+   includes private notes.
+
+Tests: `python3 -m unittest discover scripts`.
+
 ## Deployment (GitHub Pages + custom domain)
 
 1. Create repo `tonyandrewmeyer/tonyandrewmeyer.com` and push this tree to
