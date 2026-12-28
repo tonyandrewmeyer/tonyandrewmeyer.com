@@ -107,6 +107,29 @@ export, which needs redoing now and then to pick up new favourites:
 3. Commit `data/book_releases/watchlist.json`, but not the export, which
    includes private notes.
 
+### Trying an automatic export
+
+`.github/workflows/goodreads-export-test.yml` is a trial, run by hand from the
+Actions tab, of whether Goodreads accepts a saved sign-in from GitHub's
+servers. It only prints counts. To set it up, on a computer with Chrome,
+[uv](https://docs.astral.sh/uv/) and `gh`:
+
+```sh
+# Sign in by hand; saves only the Goodreads cookies.
+uv run scripts/goodreads_export.py login
+# Check it works from here first.
+uv run scripts/goodreads_export.py export goodreads_library_export.csv
+
+# Make an environment that only main can use, and put the session in it.
+repo=repos/tonyandrewmeyer/tonyandrewmeyer.com/environments/goodreads
+echo '{"deployment_branch_policy": {"protected_branches": false, "custom_branch_policies": true}}' |
+  gh api -X PUT "$repo" --input -
+gh api "$repo/deployment-branch-policies" -f name=main
+gh secret set GOODREADS_SESSION --env goodreads < ~/.config/book-releases/goodreads-session.json
+```
+
+When the session expires, repeat the first and last commands.
+
 Tests: `python3 -m unittest discover scripts`.
 
 ## Deployment (GitHub Pages + custom domain)

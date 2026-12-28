@@ -1,0 +1,28 @@
+name: Test the Goodreads export
+
+# A trial of whether Goodreads accepts a saved sign-in from GitHub's servers.
+# It prints counts only; the export contains private notes, so it stays in the
+# runner's temporary folder and is never uploaded or committed.
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: goodreads  # Holds the secret, and only allows main.
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78 # v7.6.0
+        with:
+          enable-cache: false
+      - name: Download the export
+        env:
+          GOODREADS_SESSION: ${{ secrets.GOODREADS_SESSION }}
+        run: uv run scripts/goodreads_export.py export "${RUNNER_TEMP}/goodreads.csv"
