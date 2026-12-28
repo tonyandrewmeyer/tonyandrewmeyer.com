@@ -77,3 +77,4 @@ te-ledoz-tropical	https://www.teledoz.co.nz/shop/p/tropical
 skull-vanilla	https://skullmilk.nz/
 retros-fruit-twister	https://www.drinkretros.com/products/retros-fruit-twister-330ml-12-pack
 retros-bluey-raspberry	https://www.drinkretros.com/products/retros-bluey-raspberry-330ml-copy
+retros-sour-feijoa	https://www.drinkretros.com/products/retros-sour-feijoa-330ml-12-pack
