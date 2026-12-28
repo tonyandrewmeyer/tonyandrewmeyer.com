@@ -159,7 +159,7 @@ def read_export(path: Path) -> list[dict]:
 def choose(books: list[dict], min_rating: float) -> tuple[dict, dict]:
     """Pick the liked authors, and the series that haven't been given up on.
 
-    A series counts as given up on if the furthest book read was rated below 3.
+    A series counts as given up on if the furthest book read was rated below 2.
     Both results map a name to the books it was chosen for, best evidence first.
     """
     authors: dict[str, list[dict]] = {}
@@ -175,7 +175,7 @@ def choose(books: list[dict], min_rating: float) -> tuple[dict, dict]:
     for name, entries in series.items():
         entries.sort(key=lambda e: -e[0])
         rating = entries[0][1]["rating"]
-        if rating == 0 or rating >= 3:  # 0 means not rated.
+        if rating == 0 or rating >= 2:  # 0 means not rated.
             current[name] = [book for _, book in entries]
     return authors, current
 

@@ -76,7 +76,7 @@ class ChooseTests(unittest.TestCase):
             book("One", series=[("Good", 1.0)]),
             book("Two", "Bob Meh", 3, [("Okay", 1.0)]),
             book("Three", "Cat Dull", 5, [("Soured", 1.0)]),
-            book("Four", "Cat Dull", 2, [("Soured", 2.0)]),
+            book("Four", "Cat Dull", 1, [("Soured", 2.0)]),
         ]
         authors, series = br.choose(books, 4)
         self.assertEqual(set(authors), {"Ann Author", "Cat Dull"})
@@ -87,8 +87,8 @@ class ChooseTests(unittest.TestCase):
         rows = [
             "Title,Author,My Rating,Exclusive Shelf",
             '"A (Up, #1)",Four Quarter,4.25,read',
-            '"B (Down, #1)",Two Half,2.5,read',
-            '"C (Flat, #1)",Three Threequarter,3.75,read',
+            '"B (Down, #1)",Two Threequarter,1.75,read',
+            '"C (Flat, #1)",Exactly Two,2,read',
             '"D (Blank, #1)",Not Rated,0,read',
         ]
         with tempfile.TemporaryDirectory() as folder:

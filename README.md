@@ -92,7 +92,7 @@ always rewritten so it stays in sync if a downloaded extension changes.
 `.github/workflows/book-releases.yml` runs `scripts/book_releases.py check`
 every day. It asks Open Library what has come out from authors I've rated 4 or
 higher on Goodreads, and in series I've started (unless I rated the furthest
-book I've read below 3). New books go in an Atom feed at `/book-releases.xml`, and
+book I've read below 2). New books go in an Atom feed at `/book-releases.xml`, and
 to my phone if the `NTFY_TOPIC` repository secret is set to an
 [ntfy.sh](https://ntfy.sh) topic. Anyone who knows the topic can read it, so
 use a long random name.
