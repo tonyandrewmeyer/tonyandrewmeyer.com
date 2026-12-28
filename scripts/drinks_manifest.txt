@@ -75,3 +75,4 @@ petes-natural-kola	https://petesnatural.co.nz/shop/kola-12-pack-cans/
 node-rapid-hydration-mango	https://nodedrink.com/products/node-mango-electrolyte-drink-nz
 te-ledoz-tropical	https://www.teledoz.co.nz/shop/p/tropical
 skull-vanilla	https://skullmilk.nz/
+retros-fruit-twister	https://www.drinkretros.com/products/retros-fruit-twister-330ml-12-pack
